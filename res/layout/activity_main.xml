@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0E3A2A">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="&lt;   Permohonan paspor reguler"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="16dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:text="✕"
+                    android:textColor="#555555"
+                    android:textSize="20sp"/>
+
+                <ImageView
+                    android:id="@+id/imgPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="160dp"
+                    android:layout_marginTop="8dp"
+                    android:background="#EEEEEE"
+                    android:scaleType="centerInside"
+                    android:contentDescription="Preview KTP"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Ketuk untuk unggah foto KTP"
+                    android:textColor="#888888"
+                    android:textSize="13sp"/>
+
+                <TextView android:id="@+id/lblNama"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#1A3A5C"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@+id/etNama"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Cth: Charlize Scavendish" android:inputType="textPersonName"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView android:id="@+id/lblNik"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#1A3A5C"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:counterEnabled="true" app:counterMaxLength="16">
+                    <EditText android:id="@+id/etNik"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Masukkan NIK Anda" android:inputType="number"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView android:id="@+id/lblTgl"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#1A3A5C"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@+id/etTglLahir"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="dd/mm/yyyy"
+                        android:drawableStart="@android:drawable/ic_menu_my_calendar"
+                        android:drawableTint="#1A3A5C" android:drawablePadding="10dp"
+                        android:inputType="date"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView android:id="@+id/lblJk"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#1A3A5C"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@+id/etJk"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Contoh: Laki-Laki / Perempuan" android:inputType="textPersonName"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView android:id="@+id/lblStatus"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#1A3A5C"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@+id/etStatus"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Contoh: Kawin / Belum Kawin" android:inputType="textPersonName"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button android:id="@+id/btnSimpan"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp" android:text="Lanjutkan"
+                    android:textColor="#FFFFFF" android:backgroundTint="#1A3A5C"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </ScrollView>
+</LinearLayout>
